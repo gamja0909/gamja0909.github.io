@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DX/AX — Japanese Game Industry</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#000;color:#f4f3ee;font-family:Arial,"Apple SD Gothic Neo",sans-serif}body{display:grid;place-items:center;overflow:hidden}.intro-stage{position:relative;width:min(100vw,calc(100dvh * 1400 / 768));aspect-ratio:1400/768;overflow:hidden;isolation:isolate;background:#000;container-type:inline-size}.art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none}.decor{z-index:1}.hero{z-index:2}.description{z-index:3}.star{transform-box:fill-box;transform-origin:center;opacity:0}.decoration,.hero,.description,.next-stage{opacity:0}.playing .decoration{animation:decor-in 520ms cubic-bezier(.2,.8,.2,1) both}.playing .hero{animation:hero-in 660ms cubic-bezier(.2,.8,.2,1) 520ms both}.playing .description{animation:description-in 440ms ease-out 1180ms both}.playing .star{animation:star-in 720ms cubic-bezier(.18,.78,.25,1) calc(1620ms + var(--star-delay)) both}.playing .next-stage{animation:button-in 350ms ease-out 2580ms both}.next-stage{position:absolute;z-index:5;right:4.3%;bottom:5%;display:flex;align-items:center;gap:1.15cqw;color:#f4f3ee;text-decoration:none;padding:.65cqw .65cqw .65cqw 1.65cqw;border:1px solid #ffffff55;border-radius:100px;background:#0d0d10e8;transition:background .22s,border-color .22s,transform .18s,box-shadow .22s;pointer-events:none}.ready .next-stage{pointer-events:auto}.next-stage:hover{background:#271019;border-color:#f30b31}.next-stage:active,.next-stage.pressed{transform:scale(.96) translateY(1px);background:#32151d;box-shadow:inset 0 3px 12px #0009;border-color:#bd2845}.next-stage:focus-visible{outline:2px solid #f30b31;outline-offset:4px}.next-label{display:flex;flex-direction:column;gap:.35cqw;white-space:nowrap}.next-label small{font-size:.7cqw;letter-spacing:.12em;color:#b9b9bd}.next-label strong{font-size:1.1cqw;letter-spacing:.08em;font-weight:700}.arrow{display:grid;place-items:center;width:3.65cqw;height:3.65cqw;border-radius:50%;background:#f30b31;transition:background .2s,transform .18s}.arrow svg{width:45%;height:45%}.next-stage:active .arrow,.next-stage.pressed .arrow{background:#a90c2a;transform:scale(.94)}.wipe{position:absolute;z-index:20;inset:-20% -35%;background:linear-gradient(90deg,#18181c 0%,#18181c 94%,#f30b31 94%,#f30b31 96%,#18181c 96%);transform:translateX(-105%) skewX(-18deg);pointer-events:none;visibility:hidden}.leaving .wipe{visibility:visible;animation:wipe-out 750ms cubic-bezier(.45,0,.25,1) both}
+@keyframes decor-in{from{opacity:0;transform:translateX(-1.5%) scale(.99)}to{opacity:1;transform:none}}@keyframes hero-in{from{opacity:0;transform:translateY(2%) scale(.985)}to{opacity:1;transform:none}}@keyframes description-in{from{opacity:0;transform:translateY(.8%)}to{opacity:1;transform:none}}@keyframes star-in{0%{opacity:0;transform:translate(-36px,22px) rotate(-100deg) scale(.35)}45%{opacity:1;transform:translate(10px,-8px) rotate(35deg) scale(1.08)}78%{opacity:1;transform:translate(-3px,2px) rotate(-8deg) scale(.98)}100%{opacity:1;transform:none}}@keyframes button-in{from{opacity:0}to{opacity:1}}@keyframes wipe-out{0%{transform:translateX(-105%) skewX(-18deg)}100%{transform:translateX(0) skewX(-18deg)}}
+@media(prefers-reduced-motion:reduce){.playing .decoration,.playing .hero,.playing .description,.playing .star,.playing .next-stage{animation:none;opacity:1;transform:none}.leaving .wipe{animation:none}.next-stage,.arrow{transition:none}}
+</style></head><body>
+<main class="intro-stage" id="introStage" aria-label="일본 게임 산업 소개">
+<!-- PDF 1: Original decorations, with four stars separated -->
+<svg class="art decor" viewBox="0 0 1400 768" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="art-clip"><rect width="1400" height="768"/></clipPath></defs><g clip-path="url(#art-clip)">
+<g class="decoration"><path transform="matrix(1,0,0,-1,789.9556,308.6222)" d="M0 0 187.022 115.911 83.2 32.711 388.267 67.556 102.4-17.778Z" fill="#f3132d"/>
+</g>
+<g class="star star-2" style="--star-delay:0ms"><path transform="matrix(1,0,0,-1,869.6,361.9556)" d="M0 0 1.991-5.049 7.467-5.404 3.271-8.889 4.622-14.151 0-11.236-4.622-14.151-3.271-8.889-7.467-5.404-1.991-5.049Z" fill="#ff1830"/>
+</g>
+<g class="star star-3" style="--star-delay:80ms"><path transform="matrix(1,0,0,-1,926.4889,461.5111)" d="M0 0 1.636-4.124 6.116-4.409 2.702-7.253 3.769-11.591 0-9.244-3.769-11.591-2.702-7.253-6.116-4.409-1.636-4.124Z" fill="#ff1830"/>
+</g>
+<g class="decoration"><path transform="matrix(1,0,0,-1,1156.8888,.00030517579)" d="M0 0-151.466-197.689-22.045-169.244-38.4-277.333 32.711-113.066-88.177-151.466 32.711 0Z" fill="#ff1630"/>
+</g>
+<g class="decoration"><path transform="matrix(1,0,0,-1,1175.3776,.00030517579)" d="M0 0-119.466-172.089-19.911-148.621-46.222-224 14.223-111.644-78.222-135.111 14.223 0Z" fill="#08090b"/>
+</g>
+<g class="decoration"><path transform="matrix(1,0,0,-1,0,139.5882)" d="M0 0V-32.628L76.304 27.107Z" fill="#ed102b"/>
+</g>
+<g class="decoration"><path transform="matrix(1,0,0,-1,928.9338,571.5544)" d="M0 0 30.005-3.676 471.067-126.047V-125.081L-49.187 41.065ZM84.136-70.243 0 0-201.556 24.696Z" fill="#ff1830"/>
+</g>
+<g class="decoration"><path transform="matrix(1,0,0,-1,350.4888,768)" d="M0 0H181.334L442.311 106.667 245.334 75.378 318.578 128Z" fill="#ff1830"/>
+</g>
+<g class="decoration"><g>
+<path transform="matrix(1,0,0,-1,-31.2592,561.1413)" stroke-width="3" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M0 0 74.107 177.163 39.369 22.001 185.268 92.634 33.58-31.264 0 0Z"/>
+</g>
+</g>
+<g class="decoration"><path transform="matrix(1,0,0,-1,659.8222,84.89319)" d="M0 0 90.311 29.156 51.2 3.556 120.178 18.489 53.333-9.956Z" fill="#ffffff"/>
+</g>
+<g class="decoration"><path transform="matrix(1,0,0,-1,690.4,7.9298098)" d="M0 0-184.763-44.699-130.421-16.668-368.365-91.379-350.895-56.064-565.158-90.156V-129.552L-372.632-100.005-371.246-97.204-128.092-65.155Z" fill="#ff1b32"/>
+</g>
+<g class="star star-12" style="--star-delay:160ms"><path transform="matrix(1,0,0,-1,808.507,87.128177)" d="M0 0 1.884-24.079 24.337-32.752 2.047-42.014 .772-66.017-14.91-47.787-38.176-53.865-25.576-33.396-38.643-13.102-15.242-18.736Z" fill="#ff1830"/>
+</g>
+<g class="star star-13" style="--star-delay:240ms"><path transform="matrix(1,0,0,-1,1335.9121,423.923)" d="M0 0-2.698-18.529 12.863-28.952-5.562-32.141-10.758-50.127-19.436-33.546-38.137-34.265-25.118-20.811-31.515-3.241-14.733-11.557Z" fill="#ff1830"/>
+</g>
+</g></svg>
+<!-- PDF 2: Original title and Morgana, original transparency and placement -->
+<img class="art hero" src="assets/hero.png" alt="JAPANESE GAME INDUSTRY">
+<!-- PDF 3: Original Korean description -->
+<img class="art description" src="assets/description.png" alt="일본 게임 산업은 왜 세계를 사로잡았을까? 독창적인 캐릭터와 게임 경험을 통해 전 세계 이용자에게 오랫동안 사랑받아 온 일본 게임 산업. 그 성공의 이유와 현재, 그리고 앞으로의 가능성을 살펴봅시다.">
+<!-- 페이지 2 주소가 다르면 아래 href만 변경 -->
+<a class="next-stage" id="nextStage" href="page2.html" aria-label="2페이지 역사로 이동" tabindex="-1"><span class="next-label"><small></small><strong>NEXT</strong></span><span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<div class="wipe" aria-hidden="true"></div>
+</main>
+<script>
+const stage=document.getElementById('introStage');
+const next=document.getElementById('nextStage');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// 모든 원본 이미지가 준비된 뒤에 애니메이션 재생
+async function start(){await Promise.allSettled([...stage.querySelectorAll('img')].map(img=>img.decode()));stage.classList.add('playing');setTimeout(()=>{stage.classList.add('ready');next.tabIndex=0;},reduce?0:2930);}
+start();
+next.addEventListener('click',event=>{
+ if(!stage.classList.contains('ready')){event.preventDefault();return;}
+ if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();if(stage.classList.contains('leaving')||next.classList.contains('pressed'))return;
+ const destination=next.href;next.classList.add('pressed');
+ if(reduce){location.href=destination;return;}
+ setTimeout(()=>{stage.classList.add('leaving');setTimeout(()=>{location.href=destination;},750);},150);
+});
+window.addEventListener('pageshow',event=>{if(event.persisted){stage.classList.remove('leaving');next.classList.remove('pressed');}});
+</script></body></html>
